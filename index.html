@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Manage your library books easily</p>
+    </header>
+
+    <div class="container">
+
+        <div class="dashboard">
+            <div class="card">
+                <h3>Total Books</h3>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Available Books</h3>
+                <h2 id="available">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Issued Books</h3>
+                <h2 id="issued">0</h2>
+            </div>
+        </div>
+
+        <section class="form-section">
+            <h2>Add New Book</h2>
+
+            <input type="text" id="bookId"
+                placeholder="Book ID">
+
+            <input type="text" id="bookName"
+                placeholder="Book Name">
+
+            <input type="text" id="author"
+                placeholder="Author Name">
+
+            <button onclick="addBook()">Add Book</button>
+        </section>
+
+        <section class="search-section">
+            <h2>Search Books</h2>
+
+            <input type="text" id="search"
+                placeholder="Search by book name or author..."
+                oninput="displayBooks()">
+        </section>
+
+        <section class="table-section">
+            <h2>Book Details</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Book ID</th>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookList"></tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Library Management System | BCA Mini Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
